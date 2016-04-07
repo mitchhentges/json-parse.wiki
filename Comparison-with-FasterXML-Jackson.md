@@ -1,3 +1,5 @@
+## `v1.2.0`
+
 _Comparison (lower is better):_
 
 ![](https://github.com/mitchhentges/json-parse/blob/master/resources/comparison.png)
@@ -50,7 +52,7 @@ echo "Count   |FasterXML(ms)|JsonParse(ms)";
 i="10"
 while [ $i -le 10000000 ]
 do
-	java -jar target/json-parse-1.0.3-jar-with-dependencies.jar $i
+	java -jar target/json-parse-1.2.0-jar-with-dependencies.jar $i
 	let i*=10
 done
 ```
