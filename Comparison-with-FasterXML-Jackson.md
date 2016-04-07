@@ -58,9 +58,9 @@ I used a small `bash` script to incrementally try more iterations:
 echo "Count   |FasterXML(ms)|JsonParse(ms)";
 
 i="10"
-while [ $i -le 10000000 ]
+while [ $i -le 5000000 ]
 do
 	java -jar target/json-parse-${VERSION}-jar-with-dependencies.jar $i
-	let i*=10
+	let i*=4
 done
 ```
