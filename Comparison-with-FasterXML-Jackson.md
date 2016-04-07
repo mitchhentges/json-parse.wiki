@@ -1,8 +1,16 @@
+## `v1.3.0`
+
+_Comparison (lower is better):_
+
+![](https://github.com/mitchhentges/json-parse/blob/master/resources/comparison-v1.3.0.png)
+
 ## `v1.2.0`
 
 _Comparison (lower is better):_
 
-![](https://github.com/mitchhentges/json-parse/blob/master/resources/comparison.png)
+![](https://github.com/mitchhentges/json-parse/blob/master/resources/comparison-v1.2.0.png)
+
+## Explanation
 
 To get these results, I parsed the following JSON:
 
